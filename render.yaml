@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: preppulse-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+      - key: AUTO_CREATE_TABLES
+        value: "true"
+      - key: DATABASE_URL
+        sync: false          # Set manually in Render dashboard — Neon connection string
+      - key: JWT_SECRET_KEY
+        generateValue: true
+      - key: ALLOWED_ORIGINS
+        sync: false          # Set to your Vercel URL e.g. https://preppulse.vercel.app
+      - key: HCAPTCHA_SECRET_KEY
+        sync: false          # From hcaptcha.com dashboard
+      - key: RESEND_API_KEY
+        sync: false          # From resend.com dashboard
+      - key: FROM_EMAIL
+        value: noreply@preppulse.in
+      - key: FRONTEND_URL
+        sync: false          # Your Vercel URL e.g. https://preppulse.vercel.app

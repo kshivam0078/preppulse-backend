@@ -1,0 +1,652 @@
+[
+  {
+    "board": "CBSE",
+    "state": "National",
+    "class": 12,
+    "year": 2025,
+    "highest_marks": 500,
+    "total_marks": 500,
+    "pass_pct": 88.39,
+    "topper": "Multiple students"
+  },
+  {
+    "board": "CBSE",
+    "state": "National",
+    "class": 12,
+    "year": 2024,
+    "highest_marks": 499,
+    "total_marks": 500,
+    "pass_pct": 87.98,
+    "topper": "Multiple students"
+  },
+  {
+    "board": "CBSE",
+    "state": "National",
+    "class": 12,
+    "year": 2023,
+    "highest_marks": 500,
+    "total_marks": 500,
+    "pass_pct": 87.33,
+    "topper": "Multiple students"
+  },
+  {
+    "board": "CBSE",
+    "state": "National",
+    "class": 12,
+    "year": 2022,
+    "highest_marks": 500,
+    "total_marks": 500,
+    "pass_pct": 92.71,
+    "topper": "Multiple students"
+  },
+  {
+    "board": "CBSE",
+    "state": "National",
+    "class": 12,
+    "year": 2021,
+    "highest_marks": 500,
+    "total_marks": 500,
+    "pass_pct": 99.37,
+    "topper": "Multiple students"
+  },
+  {
+    "board": "CBSE",
+    "state": "National",
+    "class": 12,
+    "year": 2020,
+    "highest_marks": 500,
+    "total_marks": 500,
+    "pass_pct": 88.78,
+    "topper": "Multiple students"
+  },
+  {
+    "board": "CBSE",
+    "state": "National",
+    "class": 10,
+    "year": 2025,
+    "highest_marks": 500,
+    "total_marks": 500,
+    "pass_pct": 94.84,
+    "topper": "Multiple students"
+  },
+  {
+    "board": "CBSE",
+    "state": "National",
+    "class": 10,
+    "year": 2024,
+    "highest_marks": 500,
+    "total_marks": 500,
+    "pass_pct": 93.6,
+    "topper": "Multiple students"
+  },
+  {
+    "board": "CBSE",
+    "state": "National",
+    "class": 10,
+    "year": 2023,
+    "highest_marks": 500,
+    "total_marks": 500,
+    "pass_pct": 93.12,
+    "topper": "Multiple students"
+  },
+  {
+    "board": "CBSE",
+    "state": "National",
+    "class": 10,
+    "year": 2022,
+    "highest_marks": 500,
+    "total_marks": 500,
+    "pass_pct": 94.4,
+    "topper": "Multiple students"
+  },
+  {
+    "board": "CBSE",
+    "state": "National",
+    "class": 10,
+    "year": 2021,
+    "highest_marks": 500,
+    "total_marks": 500,
+    "pass_pct": 99.04,
+    "topper": "Multiple students"
+  },
+  {
+    "board": "CBSE",
+    "state": "National",
+    "class": 10,
+    "year": 2020,
+    "highest_marks": 499,
+    "total_marks": 500,
+    "pass_pct": 91.46,
+    "topper": "Multiple students"
+  },
+  {
+    "board": "ICSE (CISCE)",
+    "state": "National",
+    "class": 10,
+    "year": 2024,
+    "highest_marks": 100,
+    "total_marks": 100,
+    "pass_pct": 98.94,
+    "topper": "Multiple students (100%)"
+  },
+  {
+    "board": "ICSE (CISCE)",
+    "state": "National",
+    "class": 10,
+    "year": 2023,
+    "highest_marks": 100,
+    "total_marks": 100,
+    "pass_pct": 98.9,
+    "topper": "Multiple students"
+  },
+  {
+    "board": "ICSE (CISCE)",
+    "state": "National",
+    "class": 10,
+    "year": 2022,
+    "highest_marks": 100,
+    "total_marks": 100,
+    "pass_pct": 99.97,
+    "topper": "Multiple students"
+  },
+  {
+    "board": "ICSE (CISCE)",
+    "state": "National",
+    "class": 10,
+    "year": 2021,
+    "highest_marks": 100,
+    "total_marks": 100,
+    "pass_pct": 99.98,
+    "topper": "Multiple students"
+  },
+  {
+    "board": "ICSE (CISCE)",
+    "state": "National",
+    "class": 10,
+    "year": 2020,
+    "highest_marks": 100,
+    "total_marks": 100,
+    "pass_pct": 98.82,
+    "topper": "Multiple students"
+  },
+  {
+    "board": "ISC (CISCE)",
+    "state": "National",
+    "class": 12,
+    "year": 2024,
+    "highest_marks": 100,
+    "total_marks": 100,
+    "pass_pct": 96.65,
+    "topper": "Multiple students"
+  },
+  {
+    "board": "ISC (CISCE)",
+    "state": "National",
+    "class": 12,
+    "year": 2023,
+    "highest_marks": 100,
+    "total_marks": 100,
+    "pass_pct": 96.42,
+    "topper": "Multiple students"
+  },
+  {
+    "board": "Maharashtra HSC",
+    "state": "Maharashtra",
+    "class": 12,
+    "year": 2025,
+    "highest_marks": 650,
+    "total_marks": 650,
+    "pass_pct": 95.21,
+    "topper": "Multiple"
+  },
+  {
+    "board": "Maharashtra HSC",
+    "state": "Maharashtra",
+    "class": 12,
+    "year": 2024,
+    "highest_marks": 650,
+    "total_marks": 650,
+    "pass_pct": 93.37,
+    "topper": "Tanmay Sunil Patil (99.08%)"
+  },
+  {
+    "board": "Maharashtra HSC",
+    "state": "Maharashtra",
+    "class": 12,
+    "year": 2023,
+    "highest_marks": 648,
+    "total_marks": 650,
+    "pass_pct": 91.25,
+    "topper": "Multiple"
+  },
+  {
+    "board": "Maharashtra HSC",
+    "state": "Maharashtra",
+    "class": 12,
+    "year": 2022,
+    "highest_marks": 650,
+    "total_marks": 650,
+    "pass_pct": 95.28,
+    "topper": "Multiple"
+  },
+  {
+    "board": "Maharashtra HSC",
+    "state": "Maharashtra",
+    "class": 12,
+    "year": 2021,
+    "highest_marks": 650,
+    "total_marks": 650,
+    "pass_pct": 99.63,
+    "topper": "Multiple"
+  },
+  {
+    "board": "Maharashtra HSC",
+    "state": "Maharashtra",
+    "class": 12,
+    "year": 2020,
+    "highest_marks": 647,
+    "total_marks": 650,
+    "pass_pct": 90.66,
+    "topper": "Multiple"
+  },
+  {
+    "board": "Maharashtra SSC",
+    "state": "Maharashtra",
+    "class": 10,
+    "year": 2024,
+    "highest_marks": 100,
+    "total_marks": 100,
+    "pass_pct": 95.81,
+    "topper": "Multiple (100%)"
+  },
+  {
+    "board": "Maharashtra SSC",
+    "state": "Maharashtra",
+    "class": 10,
+    "year": 2023,
+    "highest_marks": 100,
+    "total_marks": 100,
+    "pass_pct": 93.83,
+    "topper": "Multiple"
+  },
+  {
+    "board": "Maharashtra SSC",
+    "state": "Maharashtra",
+    "class": 10,
+    "year": 2022,
+    "highest_marks": 100,
+    "total_marks": 100,
+    "pass_pct": 96.94,
+    "topper": "Multiple"
+  },
+  {
+    "board": "UP Board (UPMSP)",
+    "state": "Uttar Pradesh",
+    "class": 12,
+    "year": 2025,
+    "highest_marks": 497,
+    "total_marks": 500,
+    "pass_pct": 84.13,
+    "topper": "Multiple"
+  },
+  {
+    "board": "UP Board (UPMSP)",
+    "state": "Uttar Pradesh",
+    "class": 12,
+    "year": 2024,
+    "highest_marks": 497,
+    "total_marks": 500,
+    "pass_pct": 82.6,
+    "topper": "Shubh Chapra (99.40%)"
+  },
+  {
+    "board": "UP Board (UPMSP)",
+    "state": "Uttar Pradesh",
+    "class": 12,
+    "year": 2023,
+    "highest_marks": 489,
+    "total_marks": 500,
+    "pass_pct": 75.52,
+    "topper": "Multiple"
+  },
+  {
+    "board": "UP Board (UPMSP)",
+    "state": "Uttar Pradesh",
+    "class": 12,
+    "year": 2022,
+    "highest_marks": 497,
+    "total_marks": 500,
+    "pass_pct": 85.33,
+    "topper": "Multiple"
+  },
+  {
+    "board": "UP Board (UPMSP)",
+    "state": "Uttar Pradesh",
+    "class": 12,
+    "year": 2021,
+    "highest_marks": 497,
+    "total_marks": 500,
+    "pass_pct": 97.88,
+    "topper": "Multiple"
+  },
+  {
+    "board": "UP Board (UPMSP)",
+    "state": "Uttar Pradesh",
+    "class": 12,
+    "year": 2020,
+    "highest_marks": 494,
+    "total_marks": 500,
+    "pass_pct": 74.63,
+    "topper": "Multiple"
+  },
+  {
+    "board": "UP Board (UPMSP)",
+    "state": "Uttar Pradesh",
+    "class": 10,
+    "year": 2025,
+    "highest_marks": 600,
+    "total_marks": 600,
+    "pass_pct": 90.11,
+    "topper": "Multiple"
+  },
+  {
+    "board": "UP Board (UPMSP)",
+    "state": "Uttar Pradesh",
+    "class": 10,
+    "year": 2024,
+    "highest_marks": 598,
+    "total_marks": 600,
+    "pass_pct": 89.55,
+    "topper": "Prachi Nigam (99.67%)"
+  },
+  {
+    "board": "UP Board (UPMSP)",
+    "state": "Uttar Pradesh",
+    "class": 10,
+    "year": 2023,
+    "highest_marks": 594,
+    "total_marks": 600,
+    "pass_pct": 87.33,
+    "topper": "Multiple"
+  },
+  {
+    "board": "UP Board (UPMSP)",
+    "state": "Uttar Pradesh",
+    "class": 10,
+    "year": 2022,
+    "highest_marks": 600,
+    "total_marks": 600,
+    "pass_pct": 88.18,
+    "topper": "Multiple"
+  },
+  {
+    "board": "RBSE",
+    "state": "Rajasthan",
+    "class": 12,
+    "year": 2024,
+    "highest_marks": 497,
+    "total_marks": 500,
+    "pass_pct": 91.12,
+    "topper": "Multiple"
+  },
+  {
+    "board": "RBSE",
+    "state": "Rajasthan",
+    "class": 12,
+    "year": 2023,
+    "highest_marks": 497,
+    "total_marks": 500,
+    "pass_pct": 90.49,
+    "topper": "Multiple"
+  },
+  {
+    "board": "RBSE",
+    "state": "Rajasthan",
+    "class": 12,
+    "year": 2022,
+    "highest_marks": 498,
+    "total_marks": 500,
+    "pass_pct": 92.65,
+    "topper": "Multiple"
+  },
+  {
+    "board": "MPBSE",
+    "state": "Madhya Pradesh",
+    "class": 12,
+    "year": 2024,
+    "highest_marks": 490,
+    "total_marks": 500,
+    "pass_pct": 72.72,
+    "topper": "Multiple"
+  },
+  {
+    "board": "MPBSE",
+    "state": "Madhya Pradesh",
+    "class": 12,
+    "year": 2023,
+    "highest_marks": 490,
+    "total_marks": 500,
+    "pass_pct": 54.03,
+    "topper": "Multiple"
+  },
+  {
+    "board": "MPBSE",
+    "state": "Madhya Pradesh",
+    "class": 12,
+    "year": 2022,
+    "highest_marks": 490,
+    "total_marks": 500,
+    "pass_pct": 72.72,
+    "topper": "Multiple"
+  },
+  {
+    "board": "BSEB",
+    "state": "Bihar",
+    "class": 12,
+    "year": 2024,
+    "highest_marks": 476,
+    "total_marks": 500,
+    "pass_pct": 87.21,
+    "topper": "Multiple"
+  },
+  {
+    "board": "BSEB",
+    "state": "Bihar",
+    "class": 12,
+    "year": 2023,
+    "highest_marks": 481,
+    "total_marks": 500,
+    "pass_pct": 82.65,
+    "topper": "Multiple"
+  },
+  {
+    "board": "KSEAB (Karnataka)",
+    "state": "Karnataka",
+    "class": 12,
+    "year": 2024,
+    "highest_marks": 625,
+    "total_marks": 625,
+    "pass_pct": 70.93,
+    "topper": "Multiple (100%)"
+  },
+  {
+    "board": "KSEAB (Karnataka)",
+    "state": "Karnataka",
+    "class": 12,
+    "year": 2023,
+    "highest_marks": 625,
+    "total_marks": 625,
+    "pass_pct": 62.98,
+    "topper": "Multiple"
+  },
+  {
+    "board": "TNBSE",
+    "state": "Tamil Nadu",
+    "class": 12,
+    "year": 2024,
+    "highest_marks": 1200,
+    "total_marks": 1200,
+    "pass_pct": 93.17,
+    "topper": "Multiple (100%)"
+  },
+  {
+    "board": "TNBSE",
+    "state": "Tamil Nadu",
+    "class": 12,
+    "year": 2023,
+    "highest_marks": 1200,
+    "total_marks": 1200,
+    "pass_pct": 93.86,
+    "topper": "Multiple"
+  },
+  {
+    "board": "TNBSE",
+    "state": "Tamil Nadu",
+    "class": 12,
+    "year": 2022,
+    "highest_marks": 1200,
+    "total_marks": 1200,
+    "pass_pct": 91.03,
+    "topper": "Multiple"
+  },
+  {
+    "board": "DHSE (Kerala)",
+    "state": "Kerala",
+    "class": 12,
+    "year": 2024,
+    "highest_marks": 600,
+    "total_marks": 600,
+    "pass_pct": 84.18,
+    "topper": "Multiple (100%)"
+  },
+  {
+    "board": "DHSE (Kerala)",
+    "state": "Kerala",
+    "class": 12,
+    "year": 2023,
+    "highest_marks": 600,
+    "total_marks": 600,
+    "pass_pct": 86.61,
+    "topper": "Multiple"
+  },
+  {
+    "board": "GSEB",
+    "state": "Gujarat",
+    "class": 12,
+    "year": 2024,
+    "highest_marks": 99.98,
+    "total_marks": 100,
+    "pass_pct": 72.56,
+    "topper": "Diya Mangukiya (99.98%)"
+  },
+  {
+    "board": "GSEB",
+    "state": "Gujarat",
+    "class": 12,
+    "year": 2023,
+    "highest_marks": 99.98,
+    "total_marks": 100,
+    "pass_pct": 70.11,
+    "topper": "Multiple"
+  },
+  {
+    "board": "WBCHSE",
+    "state": "West Bengal",
+    "class": 12,
+    "year": 2024,
+    "highest_marks": 499,
+    "total_marks": 500,
+    "pass_pct": 90.26,
+    "topper": "Rajdeep Mondal 499/500"
+  },
+  {
+    "board": "WBCHSE",
+    "state": "West Bengal",
+    "class": 12,
+    "year": 2023,
+    "highest_marks": 496,
+    "total_marks": 500,
+    "pass_pct": 88.98,
+    "topper": "Multiple"
+  },
+  {
+    "board": "BIEAP (Andhra Pradesh)",
+    "state": "Andhra Pradesh",
+    "class": 12,
+    "year": 2024,
+    "highest_marks": 600,
+    "total_marks": 600,
+    "pass_pct": 72.07,
+    "topper": "Multiple (100%)"
+  },
+  {
+    "board": "BIEAP (Andhra Pradesh)",
+    "state": "Andhra Pradesh",
+    "class": 12,
+    "year": 2023,
+    "highest_marks": 600,
+    "total_marks": 600,
+    "pass_pct": 64.56,
+    "topper": "Multiple"
+  },
+  {
+    "board": "TSBIE (Telangana)",
+    "state": "Telangana",
+    "class": 12,
+    "year": 2024,
+    "highest_marks": 600,
+    "total_marks": 600,
+    "pass_pct": 74.21,
+    "topper": "Multiple (100%)"
+  },
+  {
+    "board": "TSBIE (Telangana)",
+    "state": "Telangana",
+    "class": 12,
+    "year": 2023,
+    "highest_marks": 600,
+    "total_marks": 600,
+    "pass_pct": 72.44,
+    "topper": "Multiple"
+  },
+  {
+    "board": "PSEB (Punjab)",
+    "state": "Punjab",
+    "class": 12,
+    "year": 2024,
+    "highest_marks": 500,
+    "total_marks": 500,
+    "pass_pct": 93.68,
+    "topper": "Multiple"
+  },
+  {
+    "board": "PSEB (Punjab)",
+    "state": "Punjab",
+    "class": 12,
+    "year": 2023,
+    "highest_marks": 500,
+    "total_marks": 500,
+    "pass_pct": 95.07,
+    "topper": "Multiple"
+  },
+  {
+    "board": "BSEH (Haryana)",
+    "state": "Haryana",
+    "class": 12,
+    "year": 2024,
+    "highest_marks": 500,
+    "total_marks": 500,
+    "pass_pct": 87.07,
+    "topper": "Multiple"
+  },
+  {
+    "board": "BSEH (Haryana)",
+    "state": "Haryana",
+    "class": 12,
+    "year": 2023,
+    "highest_marks": 500,
+    "total_marks": 500,
+    "pass_pct": 87.63,
+    "topper": "Multiple"
+  }
+]
