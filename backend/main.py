@@ -33,7 +33,15 @@ from backend.prediction import predict_all
 # ---------------------------------------------------------------------------
 # Rate limiter
 # ---------------------------------------------------------------------------
-limiter = Limiter(key_func=get_remote_address)
+def _get_ip(request: Request) -> str:
+    forwarded = request.headers.get("X-Forwarded-For")
+    if forwarded:
+        return forwarded.split(",")[0].strip()
+    if request.client:
+        return request.client.host
+    return "0.0.0.0"
+
+limiter = Limiter(key_func=_get_ip)
 _LOGIN_LIMIT = "10/minute" if os.getenv("ENVIRONMENT") == "production" else "1000/minute"
 
 
