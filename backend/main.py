@@ -185,6 +185,38 @@ def health():
     return {"status": "healthy"}
 
 
+@app.post("/internal/seed-demo")
+def seed_demo(secret: str, db: Session = Depends(get_db)):
+    """One-time endpoint to seed demo org + users. Protected by SEED_SECRET env var."""
+    expected = os.getenv("SEED_SECRET", "")
+    if not expected or secret != expected:
+        raise HTTPException(403, "Forbidden")
+    from sqlalchemy.exc import IntegrityError as IE
+    DEMO_SLUG = "mentors-demo"
+    org = db.scalar(select(Organization).where(Organization.slug == DEMO_SLUG))
+    if not org:
+        org = Organization(name="Mentors Demo Institute", slug=DEMO_SLUG,
+                           exam_focus="JEE_MAINS,JEE_ADV,NEET", is_active=True)
+        db.add(org); db.flush()
+    users_data = [
+        {"email": "admin@mentors.demo", "full_name": "Demo Admin",   "password": "Admin@Mentors2026", "role": "org_admin"},
+        {"email": "s001@mentors.demo",  "full_name": "Demo Student", "password": "Student@001",       "role": "student"},
+    ]
+    results = []
+    for u in users_data:
+        existing = db.scalar(select(User).where(User.email == u["email"]))
+        if existing:
+            existing.password_hash = hash_password(u["password"])
+            existing.is_active = True; existing.failed_login_attempts = 0; existing.locked_until = None
+            results.append(f"updated: {u['email']}")
+        else:
+            db.add(User(org_id=org.id, email=u["email"], full_name=u["full_name"],
+                        password_hash=hash_password(u["password"]), role=u["role"], is_active=True))
+            results.append(f"created: {u['email']}")
+    db.commit()
+    return {"ok": True, "results": results}
+
+
 # ---------------------------------------------------------------------------
 # Waitlist
 # ---------------------------------------------------------------------------
